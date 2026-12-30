@@ -1,9 +1,9 @@
 {
  "user": "Skaiiner",
  "from": "2025-12-28",
- "to": "2026-12-29",
- "total": 168,
- "current_streak": 14,
+ "to": "2026-12-30",
+ "total": 169,
+ "current_streak": 15,
  "longest_streak": 56,
  "days": [
   {
@@ -1838,6 +1838,11 @@
   },
   {
    "date": "2026-12-29",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-30",
    "count": 0,
    "level": 0
   }
